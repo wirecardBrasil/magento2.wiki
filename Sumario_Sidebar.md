@@ -1,5 +1,5 @@
 ### Instalação
-*  Via Composer
+*  [Via Composer](https://github.com/moip/magento2/wiki/Via-Composer)
 *  Via Magento Marketplace
 
 ### Configuração
