@@ -7,3 +7,6 @@
 *  [Relacionamento de Atributos](https://github.com/moip/magento2/wiki/Relacionamento-de-Atributos)
 *  [Configuração De Parcelamento](https://github.com/moip/magento2/wiki/Configura%C3%A7%C3%B5es-de-Parcelamento)
 *  [Configurações do Boleto](https://github.com/moip/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto)
+
+### Importante
+* [Pré-requisitos](https://github.com/moip/magento2/wiki/Pr%C3%A9-requisitos)
