@@ -1,6 +1,6 @@
 ### Instalação
 *  [Via Composer](https://github.com/moip/magento2/wiki/Via-Composer)
-*  Via Magento Marketplace
+*  Via Magento Marketplace (em breve)
 
 ### Configuração
 *  [Autorização do Módulo](https://github.com/moip/magento2/wiki/Autorizando-o-Módulo)
@@ -10,3 +10,4 @@
 
 ### Importante
 * [Pré-requisitos](https://github.com/moip/magento2/wiki/Pr%C3%A9-requisitos)
+* [Realizando Teste](https://github.com/moip/magento2/wiki/Testes)
