@@ -22,3 +22,16 @@ Nesse processo você poderá definir de onde obtem os atributos de cpf, cnpj, no
 
 Esse processo permite apenas alterar o relacionamento e não a validação que esperamos receber dos atributos.
 
+## Dicas úteis
+No Magento 2, há 2 possibilidades de uso de campos nativo para gravar o cpf do cliente são elas:
+- O atributo relacionado a address:
+Você pode utilizar o vat_id para receber o campo CPF, nesse caso o atributo é de endereço e torna possível usar o checkout anonimo bem como outras ferramentas para otimizar a experiência do usuário.
+
+![img](https://lh5.googleusercontent.com/mS9uevTdxojG-Z4bPgffhiyJWqkH7N5b0r8Y_KmKGMQFFx48upGq2JHu9zc0yOLp1CohuUZyRMZVK4SlB_Ta=w1366-h648-rw)
+
+- O atributo relacionado ao customer:
+O taxvat habilitado em
+![img](https://lh3.googleusercontent.com/ddiYlp-fDia4OBF35eHwPwAbUnG-DQb_Qclo1MN55usQfGMmXnHi82tfqkUoxJqa8wizmflW5TFIucLdC70M=w1366-h648-rw)
+a desvantagem desse modelo é que ele impede o uso do checkout anonimo, tornando obrigatório o cliente já ter uma conta para finalizar um pedido. Além é claro de limitar uso de ferramentas como social login. E para desativar checkout anonimo altere as configurações de finalização de pedido:
+![img](https://lh3.googleusercontent.com/S-GBpvNxC79vb7dJUc_GFmp3gMLFFVDzWqfZTGaocVY8XIrt3B0oslIOMMVW8GDAzLFKonmH7XFbRN-ZRtGk=w1366-h648-rw)
+
