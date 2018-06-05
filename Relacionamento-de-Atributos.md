@@ -30,19 +30,22 @@ Há 2 possibilidades de uso de campos nativo para gravar o CPF do cliente são e
 - O atributo relacionado a address:
 Você pode utilizar o vat_id para receber o campo CPF, nesse caso o atributo é de endereço e torna possível usar o checkout anonimo bem como outras ferramentas para otimizar a experiência do usuário.
 
-![img](https://lh5.googleusercontent.com/mS9uevTdxojG-Z4bPgffhiyJWqkH7N5b0r8Y_KmKGMQFFx48upGq2JHu9zc0yOLp1CohuUZyRMZVK4SlB_Ta=w1366-h648-rw)
+![img](http://loja.moip.com.br/magento2/tutorial/vat_id.png)
 
 - O atributo relacionado ao customer:
-O taxvat habilitado em
-![img](https://lh3.googleusercontent.com/ddiYlp-fDia4OBF35eHwPwAbUnG-DQb_Qclo1MN55usQfGMmXnHi82tfqkUoxJqa8wizmflW5TFIucLdC70M=w1366-h648-rw)
+O taxvat habilitado em:
+![img](http://loja.moip.com.br/magento2/tutorial/taxvat.png)
+
 a desvantagem desse modelo é que ele impede o uso do checkout anonimo, tornando obrigatório o cliente já ter uma conta para finalizar um pedido. Além é claro de limitar uso de ferramentas como social login. E para desativar checkout anonimo altere as configurações de finalização de pedido:
-![img](https://lh3.googleusercontent.com/S-GBpvNxC79vb7dJUc_GFmp3gMLFFVDzWqfZTGaocVY8XIrt3B0oslIOMMVW8GDAzLFKonmH7XFbRN-ZRtGk=w1366-h648-rw)
+
+![img](http://loja.moip.com.br/magento2/tutorial/checkout_anonimo.png)
 
 Mas é claro que você pode criar sua própria regra de negócio e determinar a sessão de relacionamento de atributos do nosso módulo aonde será obtido o CPF de seu processo cadastral. Essa são apenas dicas que utilizam os processos nativo do Magento para captura da informação.
 
 ### Endereço
 Após a instalação do Magento os valores pré-definidos do endereço são de 2 linhas, nossa sugestão é para que altere para 4 linhas, esse processo pode ser feito em:
-![img](https://lh3.googleusercontent.com/LCl-kCC-jYhLhIh_PvCBT03WmkKsDtNnEHA7E5-BVBAP8ojIzq3qFYrr9cStbancScooxYkzSYmZT8pYaPU0=w1366-h648-rw)
+
+![img](http://loja.moip.com.br/magento2/tutorial/4linhas.png)
 
 E termine em nosso módulo a seguinte configuração:
 1ª Posição do array de endereço receberá o logradouro
