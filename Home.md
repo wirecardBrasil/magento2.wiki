@@ -1,4 +1,4 @@
-# Moip para Magento2!
+# Wirecard Brasil para Magento2!
 
 Seja bem-vinda a nosso Wiki, para facilitar o entendimento separamos nossos conteúdos em páginas específicas.
 
