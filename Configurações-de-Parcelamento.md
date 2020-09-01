@@ -1,6 +1,6 @@
 # Configuração De Parcelamento
 
-Você pode personalizar as configurações de juros que sua loja irá praticar. Essa personalização não afetará as taxas que o Moip irá comprar em sua conta, no entanto você pode obtar por assumir parte dos juros ou até mesmo assumir todo o juros de parcelamento para cada parcela.
+Você pode personalizar as configurações de juros que sua loja irá praticar. Essa personalização não afetará as taxas que o Moip irá comprar em sua conta, no entanto você pode optar por assumir parte dos juros ou até mesmo assumir todo o juros de parcelamento para cada parcela.
 
 O primeiro passo é entender o modelo de juros que é praticado, se é um juros composto ou juros simples, aqui você poderá consultar seu gerente de conta Moip, geralmente as cobranças de juros nas contas Moip são de juros simples.
 
