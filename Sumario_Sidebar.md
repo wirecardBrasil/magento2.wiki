@@ -31,6 +31,3 @@
 ### Importante
 * [Pré-requisitos](https://github.com/moip/magento2/wiki/Pr%C3%A9-requisitos)
 * [Realizando Teste](https://github.com/moip/magento2/wiki/Testes)
-
-### Outras informações
-* [Uso em checkout não nativo](https://github.com/moip/magento2/wiki/Suporte-a-OSC's)
