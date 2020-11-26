@@ -7,9 +7,9 @@
 Você precisa primeiro definir o tipo de finalização que deseja. Há 2 processos distintos:
 
 - O cliente irá passar as informações diretamente em meu checkout
-Para esse cenário [siga essa orientação](https://github.com/wirecardBrasil/magento2/wiki/Relacionamento-de-Atributos#cpfcnjp-no-checkout) detalhada.
+Para esse cenário siga essa [orientação](https://github.com/wirecardBrasil/magento2/wiki/Relacionamento-de-Atributos#cpfcnjp-no-checkout) detalhada.
 - O cliente precisa primeiro se cadastrar no site para então realizar um pedido
-Para esse cenário [siga essa orientação](https://github.com/wirecardBrasil/magento2/wiki/Relacionamento-de-Atributos#cpfcnjp-no-cadastro) detalhada.
+Para esse cenário siga essa [orientação](https://github.com/wirecardBrasil/magento2/wiki/Relacionamento-de-Atributos#cpfcnjp-no-cadastro) detalhada.
 </details>
 <details>
 <summary>
@@ -21,13 +21,13 @@ Por padrão esse módulo não oferece split ou ações de voltadas para marketpl
 <summary>
 <i>Onde insiro o token e key?</i>
 </summary>
-Esse módulo trabalha com login oAuth 2.0 não sendo necessário o uso de token e key. Para mais informações de como configurar sua conta veja [esse tópico de nossa Wiki](https://github.com/wirecardBrasil/magento2/wiki/Autorizando-o-M%C3%B3dulo)
+Esse módulo trabalha com login oAuth 2.0 não sendo necessário o uso de token e key. Para mais informações de como configurar sua conta veja esse tópico de nossa [Wiki](https://github.com/wirecardBrasil/magento2/wiki/Autorizando-o-M%C3%B3dulo)
 </details>
 <details>
 <summary>
 <i>Como funciona a atualização de status?</i>
 </summary>
-Nosso módulo oferece atualização por webhook e tem como contigência um serviço de cron para acompanhamento de status de seu pedido. Para mais informações consulte a sessão [Atualização de status](https://github.com/wirecardBrasil/magento2/wiki/Atualiza%C3%A7%C3%A3o-de-Status)
+Nosso módulo oferece atualização por webhook e tem como contigência um serviço de cron para acompanhamento de status de seu pedido. Para mais informações consulte a sessão Atualização de [status](https://github.com/wirecardBrasil/magento2/wiki/Atualiza%C3%A7%C3%A3o-de-Status)
 </details>
 <details>
 <summary>
