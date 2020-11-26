@@ -6,9 +6,9 @@
 
 Você precisa primeiro definir o tipo de finalização que deseja. Há 2 processos distintos:
 
-- O cliente irá passar as informações diretamente em meu checkout
+- O cliente irá passar as informações diretamente em meu **checkout**
 Para esse cenário siga essa [orientação](https://github.com/wirecardBrasil/magento2/wiki/Relacionamento-de-Atributos#cpfcnjp-no-checkout) detalhada.
-- O cliente precisa primeiro se cadastrar no site para então realizar um pedido
+- O cliente precisa primeiro se **cadastrar** no site para então realizar um pedido
 Para esse cenário siga essa [orientação](https://github.com/wirecardBrasil/magento2/wiki/Relacionamento-de-Atributos#cpfcnjp-no-cadastro) detalhada.
 </details>
 <details>
