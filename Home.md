@@ -1,5 +1,6 @@
-# Wirecard Brasil para Magento2!
+<img src="https://github.com/wirecardBrasil/magento2/raw/master/view/adminhtml/web/images/logo.svg" align="right" />
 
+# Moip 🖤 Magento 2
 Seja bem-vinda a nosso Wiki, para facilitar o entendimento separamos nossos conteúdos em páginas específicas.
 
 ### Instalação
