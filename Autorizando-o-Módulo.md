@@ -10,7 +10,7 @@ Nesse processo você pode ainda escolhar o Ambiente:
 - Produção - Ambiente destinado a processamento real de pedidos. 
 
 Após a escolha do ambiente você poderá clicar em Conectar a conta MOIP:
-![autorizar](http://loja.moip.com.br/magento2/tutorial/connect_botao.png)
+![Autorizacao](https://user-images.githubusercontent.com/1786389/100376238-ed4e0500-2fed-11eb-9788-8d6d1c04f17d.png)
 
 Entre com seu login e senha da conta moip (caso não esteja ainda logado no Moip) e verá uma tela de solicitação de autorização de uso do app. 
 Clique em "Permitir".
