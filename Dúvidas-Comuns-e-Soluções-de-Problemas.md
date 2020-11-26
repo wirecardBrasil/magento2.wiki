@@ -58,13 +58,13 @@ Quando tivermos um retorno de pago iremos comunicar o seu site sobre o pagamento
 
 São 7 as bandeiras aceitas:
 
-- Visa
-- MasterCard
-- Elo
-- AmericanExpress
-- Diners Club
-- Hiper
-- Hipercard
+- ![Visa](https://raw.githubusercontent.com/wirecardBrasil/magento2/master/view/base/web/images/cc/vi.svg) 
+- ![MasterCard](https://raw.githubusercontent.com/wirecardBrasil/magento2/master/view/base/web/images/cc/mc.svg)
+- ![Elo](https://raw.githubusercontent.com/wirecardBrasil/magento2/master/view/base/web/images/cc/elo.svg)
+- ![AmericanExpress](https://raw.githubusercontent.com/wirecardBrasil/magento2/master/view/base/web/images/cc/ae.svg)
+- ![DinersClub](https://raw.githubusercontent.com/wirecardBrasil/magento2/master/view/base/web/images/cc/dn.svg)
+- ![Hiper](https://raw.githubusercontent.com/wirecardBrasil/magento2/master/view/base/web/images/cc/hi.svg)
+- ![Hipercard](https://raw.githubusercontent.com/wirecardBrasil/magento2/master/view/base/web/images/cc/hc.svg)
 
 </details>
 
