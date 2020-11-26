@@ -8,7 +8,7 @@
 *  [Configuração de Parcelamento](https://github.com/moip/magento2/wiki/Configura%C3%A7%C3%B5es-de-Parcelamento)
 * [Configurações do Boleto](https://github.com/moip/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto)
   * [Captura de dados](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#defini%C3%A7%C3%A3o-de-captura-de-dados-no-formul%C3%A1rio-de-pagamento)
-  * [Tempo de Vencimento](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#tempo-de-vencimento)
+  * [Tempo de vencimento](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#tempo-de-vencimento)
   * [Instruções impressas](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#instru%C3%A7%C3%B5es-impressas-no-boleto)
   * [Instruções exibidas no checkout](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#instru%C3%A7%C3%B5es-exibidas-no-checkout)
 *  [Webhooks](https://github.com/moip/magento2/wiki/webhooks)
