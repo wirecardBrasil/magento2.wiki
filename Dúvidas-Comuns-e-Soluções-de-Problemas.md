@@ -68,3 +68,9 @@ Após a data de vencimento, que você configura em sua loja, são até 5 dias co
 </summary>
 Geralmente no mesmo dia ou em até 24 horas após o pagamento.
 </details>
+<details>
+<summary>
+<i>Com qual versão esse módulo é compatível?</i>
+</summary>
+Nossa versão principal é compatível com **2.4+** no entanto há outros ramos que são compatíveis com **2.3**. Veja mais na página de instalação.
+</details>
