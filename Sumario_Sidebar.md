@@ -4,7 +4,13 @@
 
 ### Configuração
 *  [Autorização do Módulo](https://github.com/moip/magento2/wiki/Autorizando-o-Módulo)
-*  [Relacionamento de Atributos](https://github.com/moip/magento2/wiki/Relacionamento-de-Atributos)
+* [Relacionamento de Atributos](https://github.com/moip/magento2/wiki/Relacionamento-de-Atributos)
+ * [Definição de relacionamento](https://github.com/wirecardBrasil/magento2/wiki/Relacionamento-de-Atributos/_edit#definir-atruibuto-relacionado)
+ * [Dicas utéis](https://github.com/wirecardBrasil/magento2/wiki/Relacionamento-de-Atributos/_edit#dicas-%C3%BAteis)
+  * [Captura de CPF/CNPJ](https://github.com/wirecardBrasil/magento2/wiki/Relacionamento-de-Atributos/_edit#captura-do-cpfcnpj)
+   * [CPF/CNPJ no checkout](https://github.com/wirecardBrasil/magento2/wiki/Relacionamento-de-Atributos/_edit#cpfcnjp-no-checkout)
+   * [CPF/CNPJ no cadastro](https://github.com/wirecardBrasil/magento2/wiki/Relacionamento-de-Atributos/_edit#cpfcnpj-no-cadastro)
+  * [Endereço](https://github.com/wirecardBrasil/magento2/wiki/Relacionamento-de-Atributos#endere%C3%A7o)
 * [Cartão de Crédito](https://github.com/wirecardBrasil/magento2/wiki/Cart%C3%A3o-de-Cr%C3%A9dito)
   * [Captura de dados](https://github.com/wirecardBrasil/magento2/wiki/Cart%C3%A3o-de-Cr%C3%A9dito#captura-de-dados-no-formul%C3%A1rio-de-pagamento)
   * [Parcelamento](https://github.com/wirecardBrasil/magento2/wiki/Cart%C3%A3o-de-Cr%C3%A9dito#parcelamento)
