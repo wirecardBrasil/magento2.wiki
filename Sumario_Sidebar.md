@@ -5,8 +5,15 @@
 ### Configuração
 *  [Autorização do Módulo](https://github.com/moip/magento2/wiki/Autorizando-o-Módulo)
 *  [Relacionamento de Atributos](https://github.com/moip/magento2/wiki/Relacionamento-de-Atributos)
-*  [Configuração de Parcelamento](https://github.com/moip/magento2/wiki/Configura%C3%A7%C3%B5es-de-Parcelamento)
-* [Configurações do Boleto](https://github.com/moip/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto)
+* [Cartão de Crédito](https://github.com/wirecardBrasil/magento2/wiki/Cart%C3%A3o-de-Cr%C3%A9dito)
+  * [Captura de dados](https://github.com/wirecardBrasil/magento2/wiki/Cart%C3%A3o-de-Cr%C3%A9dito#captura-de-dados-no-formul%C3%A1rio-de-pagamento)
+  * [Parcelamento](https://github.com/wirecardBrasil/magento2/wiki/Cart%C3%A3o-de-Cr%C3%A9dito#parcelamento)
+    * [Número máximo de parcelas](https://github.com/wirecardBrasil/magento2/wiki/Cart%C3%A3o-de-Cr%C3%A9dito#n%C3%BAmero-m%C3%A1ximo-de-parcelas)
+    * [Valor mínimo por parcela](https://github.com/wirecardBrasil/magento2/wiki/Cart%C3%A3o-de-Cr%C3%A9dito#valor-m%C3%ADnimo-por-parcela)
+    * [Taxa de juros por parcela](https://github.com/wirecardBrasil/magento2/wiki/Cart%C3%A3o-de-Cr%C3%A9dito#taxa-de-juros-para-cada-parcela)
+    * [Exemplo de regra de negócio](https://github.com/wirecardBrasil/magento2/wiki/Cart%C3%A3o-de-Cr%C3%A9dito#exemplo-de-regra-de-neg%C3%B3cio)
+
+* [Boleto](https://github.com/moip/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto)
   * [Captura de dados](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#defini%C3%A7%C3%A3o-de-captura-de-dados-no-formul%C3%A1rio-de-pagamento)
   * [Tempo de vencimento](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#tempo-de-vencimento)
   * [Instruções impressas](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#instru%C3%A7%C3%B5es-impressas-no-boleto)
