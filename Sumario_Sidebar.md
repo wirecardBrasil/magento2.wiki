@@ -24,7 +24,9 @@
   * [Tempo de vencimento](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#tempo-de-vencimento)
   * [Instruções impressas](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#instru%C3%A7%C3%B5es-impressas-no-boleto)
   * [Instruções exibidas no checkout](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#instru%C3%A7%C3%B5es-exibidas-no-checkout)
-*  [Webhooks](https://github.com/moip/magento2/wiki/webhooks)
+* [Atualização de Status](https://github.com/wirecardBrasil/magento2/wiki/Atualiza%C3%A7%C3%A3o-de-Status)
+  * [Webhook](https://github.com/wirecardBrasil/magento2/wiki/Atualiza%C3%A7%C3%A3o-de-Status#webhook)
+  * [CronTab](https://github.com/wirecardBrasil/magento2/wiki/Atualiza%C3%A7%C3%A3o-de-Status#crontab)
 
 ### Importante
 * [Pré-requisitos](https://github.com/moip/magento2/wiki/Pr%C3%A9-requisitos)
