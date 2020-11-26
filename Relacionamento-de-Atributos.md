@@ -16,7 +16,7 @@ Você pode personalizar via admin o relacionamento de campos entre a sua aplica�
 
 No seu admin você pode alterar esse relacionamento de atributos, para isto vá em Lojas -> Configurações -> Métodos de pagamento -> Moip Base Abra a sessão Configuração Avançada e altere o relacionamento.
 
-![img](http://loja.moip.com.br/magento2/tutorial/configuracao_atributo.png)
+![Relacionamento-de-Atributos](https://user-images.githubusercontent.com/1786389/100376320-17072c00-2fee-11eb-8ae7-59158fc4c796.png)
 
 Nesse processo você poderá definir de onde obtem os atributos de cpf, cnpj, nome da empresa, podendo estes serem obtidos do formulário de criação de conta (customer) ou do formulário de checkout (address, tanto shipping como o billing).
 
