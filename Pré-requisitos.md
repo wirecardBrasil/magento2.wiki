@@ -2,7 +2,7 @@
 
 ## Para versão 1.0.x:
 
-Magento 2.2.x ou menor que 2.4.
+Magento 2.3.x ou menor que 2.4.
 
 PHP mínimo de 7.0.2
 
