@@ -29,10 +29,13 @@
 * [Atualização de Status](https://github.com/wirecardBrasil/magento2/wiki/Atualiza%C3%A7%C3%A3o-de-Status)
   * [Webhook](https://github.com/wirecardBrasil/magento2/wiki/Atualiza%C3%A7%C3%A3o-de-Status#webhook)
   * [CronTab](https://github.com/wirecardBrasil/magento2/wiki/Atualiza%C3%A7%C3%A3o-de-Status#crontab)
+### Gerenciamento de Pedidos
+* [Autorizar pagamento](https://github.com/wirecardBrasil/magento2/wiki/Gerenciamento-de-Pedidos#autorizar-pagamento)
+* [Negar pagamento](https://github.com/wirecardBrasil/magento2/wiki/Gerenciamento-de-Pedidos#negar-pagamento)
+* [Reembolso](https://github.com/wirecardBrasil/magento2/wiki/Gerenciamento-de-Pedidos#reembolso-do-pagamento)
 ### Dúvidas Comuns e Soluções de Problemas
 * [Dúvidas Comuns](https://github.com/wirecardBrasil/magento2/wiki/D%C3%BAvidas-Comuns-e-Solu%C3%A7%C3%B5es-de-Problemas#d%C3%BAvidas-comuns)
 * [Soluções de Problemas](https://github.com/wirecardBrasil/magento2/wiki/D%C3%BAvidas-Comuns-e-Solu%C3%A7%C3%B5es-de-Problemas#d%C3%BAvidas-comuns)
-
 ### Importante
 * [Pré-requisitos](https://github.com/moip/magento2/wiki/Pr%C3%A9-requisitos)
 * [Realizando Teste](https://github.com/moip/magento2/wiki/Testes)
