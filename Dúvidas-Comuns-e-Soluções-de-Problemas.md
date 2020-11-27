@@ -1,6 +1,26 @@
 # Dúvidas comuns
 
 <details>
+<summary><i>Como instalar?</i></summary>
+
+Temos 3 métodos disponíveis:
+
+*  [Via Composer](https://github.com/wirecardBrasil/magento2/wiki/Instala%C3%A7%C3%A3o#instala%C3%A7%C3%A3o-via-composer)
+*  [Via Magento Marketplace](https://github.com/wirecardBrasil/magento2/wiki/Instala%C3%A7%C3%A3o#instala%C3%A7%C3%A3o-via-magento-marketplace)
+*  [Manual](https://github.com/wirecardBrasil/magento2/wiki/Instala%C3%A7%C3%A3o#manual)
+
+</details>
+
+<details>
+<summary><i>Como obter suporte?</i></summary>
+
+Você abrir um [reporte de erro aqui](https://github.com/wirecardBrasil/magento2/issues/new) pelo GitHub relatando o problema que possuí.
+
+Ou ainda entrar em contato por email em magento@moip.com.br
+
+</details>
+
+<details>
 <summary><i>Como capturar o CPF/CNPJ?</i></summary>
 
 Você precisa primeiro definir o tipo de finalização que deseja. Há 2 processos distintos:
