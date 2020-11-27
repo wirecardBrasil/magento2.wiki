@@ -21,13 +21,13 @@ Você poderá realizar seu pedido com seu cartão de crédito pessoal, em sandbo
 
 | Bandeira  	  | Número do cartão para Teste     	           | CVV  | Expiração |
 | --------------- | ---------------------------------------------- | ---- | --------- |
-| Visa       	  | 4747474747474747							   | 123  | 10/20	  |
-| Mastercard 	  | 5453010000066167							   | 123  | 10/20	  |
-| Elo       	  | 6362970000457013							   | 123  | 10/20	  |
-| Dinners         | 36490102462661								   | 123  | 10/20	  |
-| AmericanExpress | 376449047333005								   | 1234 | 10/20	  |
-| Hiper       	  | 6370950000000005							   | 123  | 10/20	  |
-| Hipercard       | 6062825624254001							   | 123  | 10/20	  |
+| Visa       	  | 4747474747474747							   | 123  | 10/25	  |
+| Mastercard 	  | 5453010000066167							   | 123  | 10/25	  |
+| Elo       	  | 6362970000457013							   | 123  | 10/25	  |
+| Dinners         | 36490102462661								   | 123  | 10/25	  |
+| AmericanExpress | 376449047333005								   | 1234 | 10/25	  |
+| Hiper       	  | 6370950000000005							   | 123  | 10/25	  |
+| Hipercard       | 6062825624254001							   | 123  | 10/25	  |
 
 
 ## Testando um pagamento cancelado com cartão de crédito
