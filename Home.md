@@ -4,8 +4,9 @@
 Seja bem-vinda a nosso Wiki, para facilitar o entendimento separamos nossos conteúdos em páginas específicas.
 
 ### Instalação
-*  [Via Composer](https://github.com/moip/magento2/wiki/Via-Composer)
-*  Via Magento Marketplace (em breve)
+*  [Via Composer](https://github.com/wirecardBrasil/magento2/wiki/Instala%C3%A7%C3%A3o#instala%C3%A7%C3%A3o-via-composer)
+*  [Via Magento Marketplace](https://github.com/wirecardBrasil/magento2/wiki/Instala%C3%A7%C3%A3o#instala%C3%A7%C3%A3o-via-magento-marketplace)
+*  [Manual](https://github.com/wirecardBrasil/magento2/wiki/Instala%C3%A7%C3%A3o#manual)
 
 ### Configuração
 * [Autorização do Módulo](https://github.com/moip/magento2/wiki/Autorizando-o-Módulo)
