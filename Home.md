@@ -1,7 +1,7 @@
 <img src="https://github.com/wirecardBrasil/magento2/raw/master/view/adminhtml/web/images/logo.svg" align="right" />
 
 # Moip 🖤 Magento 2
-Seja bem-vinda a nosso Wiki, para facilitar o entendimento separamos nossos conteúdos em páginas específicas.
+Seja bem-vinda a nossa Wiki, para facilitar o entendimento separamos nossos conteúdos em páginas específicas.
 
 ### Instalação
 *  [Via Composer](https://github.com/wirecardBrasil/magento2/wiki/Instala%C3%A7%C3%A3o#instala%C3%A7%C3%A3o-via-composer)
