@@ -25,7 +25,7 @@ Seja bem-vinda a nossa Wiki, para facilitar o entendimento separamos nossos cont
     * [Taxa de juros por parcela](https://github.com/wirecardBrasil/magento2/wiki/Cart%C3%A3o-de-Cr%C3%A9dito#taxa-de-juros-para-cada-parcela)
     * [Exemplo de regra de negócio](https://github.com/wirecardBrasil/magento2/wiki/Cart%C3%A3o-de-Cr%C3%A9dito#exemplo-de-regra-de-neg%C3%B3cio)
 
-* [Boleto](https://github.com/moip/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto)
+* [Boleto](https://github.com/moip/magento2/wiki/Boleto)
   * [Captura de dados](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#defini%C3%A7%C3%A3o-de-captura-de-dados-no-formul%C3%A1rio-de-pagamento)
   * [Tempo de vencimento](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#tempo-de-vencimento)
   * [Instruções impressas](https://github.com/wirecardBrasil/magento2/wiki/Configura%C3%A7%C3%B5es-do-Boleto#instru%C3%A7%C3%B5es-impressas-no-boleto)
