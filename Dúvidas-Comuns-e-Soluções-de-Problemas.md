@@ -104,6 +104,19 @@ Geralmente no mesmo dia ou em até 24 horas após o pagamento.
 
 </details>
 
+<details>
+<summary><i>Esse módulo é homologado?</i></summary>
+
+Sim, esse módulo foi homologado tanto pela [Magento](https://marketplace.magento.com/moip-magento22.html#product.info.details.quality_report) como pela Wirecard.
+
+</details>
+
+<details>
+<summary><i>Eu preciso solicitar homologação?</i></summary>
+
+Não, esse módulo foi homologado tanto pela [Magento](https://marketplace.magento.com/moip-magento22.html#product.info.details.quality_report) como pela Wirecard.
+
+</details>
 
 <details>
 <summary><i>Com qual versão esse módulo é compatível?</i></summary>
