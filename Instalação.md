@@ -21,7 +21,7 @@ php bin/magento setup:upgrade
 
 <details>
 <summary>
-<i>Para Magento 2.4+</i>
+<i>Para Magento 2.3.x</i>
 </summary>
 
 ```ssh
@@ -54,6 +54,23 @@ composer require moip/magento22
 Atenção no repositório da Magento nosso módulo é chamado de **magento22** e não apenas **magento2**, como é o caso de quem instala via packagist 
 
 Após a instalação pelo execute:
+
+```sh
+bin/magento setup:upgrade
+bin/magento setup:di:compile
+```
+
+## Manual
+
+1. Crie a pasta app/code/Moip/Magento2
+
+Na pasta principal de seu Magento (que geralmente é var/www/html, public_html), crie caso ainda não tenha, a pasta app/code/, e dentro dela a pasta Moip, navegue até essa pasta recém criada (app/code/Moip) e dentro dela crie a pasta Magento2, você ficará com a seguinte estrutura de pasta app/code/Moip/Magento2
+
+2. [Faça o download](https://github.com/wirecardBrasil/magento2/archive/master.zip) e descompacte o arquivo recebido.
+
+3. Envie o conteúdo da pasta magento2-master obtida no download para dentro da pasta Magento2 que você criou em app/code/Moip/Magento2
+
+4. Você deverá registrar o módulo, rodando, também na pasta principal do seu magento, o comando:
 
 ```sh
 bin/magento setup:upgrade
