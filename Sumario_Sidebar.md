@@ -1,3 +1,5 @@
+![Wirecard](https://github.com/wirecardBrasil/magento2/raw/master/view/adminhtml/web/images/logo.svg)
+# Moip 🖤 Magento 2
 ### Instalação
 *  [Via Composer](https://github.com/wirecardBrasil/magento2/wiki/Instala%C3%A7%C3%A3o#instala%C3%A7%C3%A3o-via-composer)
 *  [Via Magento Marketplace](https://github.com/wirecardBrasil/magento2/wiki/Instala%C3%A7%C3%A3o#instala%C3%A7%C3%A3o-via-magento-marketplace)
