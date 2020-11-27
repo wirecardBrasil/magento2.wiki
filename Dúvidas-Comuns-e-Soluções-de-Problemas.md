@@ -12,6 +12,20 @@ Temos 3 métodos disponíveis:
 </details>
 
 <details>
+<summary><i>Como gerenciar meus pedidos?</i></summary>
+
+Toda a comunicação de status da sua venda é feita e**xclusivamente pela Wirecard**, retornando a venda como paga, cancelada ou reembolsada.
+
+No entanto caso queira realizar manualmente as ações consulte a documentação:
+
+* [Autorizar pagamento](https://github.com/wirecardBrasil/magento2/wiki/Gerenciamento-de-Pedidos#autorizar-pagamento)
+* [Negar pagamento](https://github.com/wirecardBrasil/magento2/wiki/Gerenciamento-de-Pedidos#negar-pagamento)
+* [Reembolso](https://github.com/wirecardBrasil/magento2/wiki/Gerenciamento-de-Pedidos#reembolso-do-pagamento)
+
+</details>
+
+
+<details>
 <summary><i>Como obter suporte?</i></summary>
 
 Você abrir um [reporte de erro aqui](https://github.com/wirecardBrasil/magento2/issues/new) pelo GitHub relatando o problema que possuí.
