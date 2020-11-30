@@ -10,7 +10,7 @@ No cenário de autorização da venda pela Wirecard é feita a comunicação via
 
 Caso queira tomar a decisão independe do status final na Wirecard, no painel administrativo ao acessar o pedido basta clicar no botão "Autorizar pagamento", **lembrando que essa ação não afetará o status da venda na Wirecard**.
 
-# Cancelar pagamento
+# Negar pagamento
 
 No cenário de cancelamento da venda pela Wirecard é feita a comunicação via Webhooks.
 
