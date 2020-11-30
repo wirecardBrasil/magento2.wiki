@@ -30,7 +30,7 @@
   * [Webhook](https://github.com/wirecardBrasil/magento2/wiki/Atualiza%C3%A7%C3%A3o-de-Status#webhook)
   * [CronTab](https://github.com/wirecardBrasil/magento2/wiki/Atualiza%C3%A7%C3%A3o-de-Status#crontab)
 ### Gerenciamento de Pedidos
-* [Autorizar pagamento](https://github.com/wirecardBrasil/magento2/wiki/Gerenciamento-de-Pedidos#autorizar-pagamento)
+* [Autorizar pagamento](https://github.com/wirecardBrasil/magento2/wiki/Gerenciamento-de-Pedidos#aceitar-pagamento)
 * [Negar pagamento](https://github.com/wirecardBrasil/magento2/wiki/Gerenciamento-de-Pedidos#negar-pagamento)
 * [Reembolso](https://github.com/wirecardBrasil/magento2/wiki/Gerenciamento-de-Pedidos#reembolso-do-pagamento)
 ### Dúvidas Comuns e Soluções de Problemas
