@@ -4,7 +4,7 @@ No painel administrativo da loja, o gestor terá a opção de Autorizar, Cancela
 
 O update de status que tem relacionamento direto com a na Wirecard é feito diretamente por Webhook ou CronTab.
 
-# Autorizar pagamento
+# Aceitar pagamento
 
 No cenário de autorização da venda pela Wirecard é feita a comunicação via Webhooks.
 
