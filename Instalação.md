@@ -45,6 +45,7 @@ composer clearcache
 pode ser usado para limpar cache do composer. Em caso de erros na instalação acima, execute e tente novamente.
 
 ## Instalação via Magento Marketplace
+Método válido apenas para versão 2.4.x
 Adquira o módulo diretamente pelo site [Magento Marketplace](https://marketplace.magento.com/moip-magento22.html) após a aquisição (o módulo é gratuito) caso ainda não tenha você deverá [criar sua chave de acesso](https://marketplace.magento.com/customer/accessKeys/index/activeTab/tab-magento_2) após isso realize um acesso ssh ao seu servidor e na root do projeto execute
 
 ```sh
@@ -61,6 +62,7 @@ bin/magento setup:di:compile
 ```
 
 ## Manual
+Método válido apenas para versão 2.4.x
 
 1. Crie a pasta app/code/Moip/Magento2
 
