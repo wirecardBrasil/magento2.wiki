@@ -25,7 +25,7 @@ php bin/magento setup:upgrade
 </summary>
 
 ```ssh
-composer require moip/magento2:1.0.x
+composer require moip/magento2:1.1.x
 php bin/magento setup:upgrade
 ```
 
@@ -63,7 +63,7 @@ bin/magento setup:di:compile
 ```
 
 ## Manual
-Método válido apenas para versão 2.4.x
+Método válido apenas para as versões 2.3.x e 2.4.x
 
 1. Crie a pasta app/code/Moip/Magento2
 
