@@ -40,4 +40,4 @@
 * [Pré-requisitos](https://github.com/moip/magento2/wiki/Pr%C3%A9-requisitos)
 * [Realizando Teste](https://github.com/moip/magento2/wiki/Testes)
 
-![Wirecard](https://github.com/wirecardBrasil/magento2/raw/master/view/adminhtml/web/images/logo.svg)
+![Wirecard](https://github.com/wirecardBrasil/magento2/raw/Magento%402.4/view/adminhtml/web/images/logo.svg)
