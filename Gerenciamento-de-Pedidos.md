@@ -27,4 +27,4 @@ Caso seja um pedido por boleto você precisará informar os dados da conta banca
 
 Você ainda pode definir o que será reembolsado: o valor total, ou apenas alguns itens do pedido, o frete...
 
-Ao clicar em "Reembolso" a Magento irá comunicar a ação ao Moip, o seu cliente precisará apenas aguarda a conclusão do reembolso, em caso de uma compra com cartão de crédito pode levar até 2 ciclos de fatura para ser apresentado, no caso de um reembolso por conta corrente apenas 72 horas.
+Ao clicar em "Reembolso" a Magento irá comunicar a ação ao Moip, o seu cliente precisará apenas aguarda a conclusão do reembolso, em caso de uma compra com cartão de crédito pode levar até 2 ciclos de fatura para ser apresentado, no caso de um reembolso por conta corrente o período de até 4 dias úteis.
