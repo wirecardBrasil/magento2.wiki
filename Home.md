@@ -1,4 +1,4 @@
-<img src="https://github.com/wirecardBrasil/magento2/raw/master/view/adminhtml/web/images/logo.svg" align="right" />
+<img src="https://github.com/wirecardBrasil/magento2/raw/Magento%402.4/view/adminhtml/web/images/logo.svg" align="right" />
 
 # Moip 🖤 Magento 2
 Seja bem-vinda a nossa Wiki, para facilitar o entendimento separamos nossos conteúdos em páginas específicas.
