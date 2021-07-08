@@ -69,11 +69,14 @@ Método válido apenas para as versões 2.3.x e 2.4.x
 
 Na pasta principal de seu Magento (que geralmente é var/www/html, public_html), crie caso ainda não tenha, a pasta app/code/, e dentro dela a pasta Moip, navegue até essa pasta recém criada (app/code/Moip) e dentro dela crie a pasta Magento2, você ficará com a seguinte estrutura de pasta app/code/Moip/Magento2
 
-2. [Faça o download](https://github.com/wirecardBrasil/magento2/archive/master.zip) e descompacte o arquivo recebido.
+2. Faça download de acordo com a versão usada:
+[Magento 2.3.x](https://github.com/wirecardBrasil/magento2/archive/refs/heads/Magento@2.3.zip) 
+[Magento 2.4.x](https://github.com/wirecardBrasil/magento2/archive/refs/heads/Magento@2.4.zip)
+Descompacte o arquivo recebido.
 
-3. Envie o conteúdo da pasta magento2-master obtida no download para dentro da pasta Magento2 que você criou em app/code/Moip/Magento2
+3. Envie o conteúdo da pasta obtida no download para dentro da pasta Magento2 que você criou em app/code/Moip/Magento2
 
-4. Você deverá registrar o módulo, rodando, também na pasta principal do seu magento, o comando:
+4. Você deverá registrar o módulo, rodando, também na pasta principal do sua Magento, o comando:
 
 ```sh
 bin/magento setup:upgrade
