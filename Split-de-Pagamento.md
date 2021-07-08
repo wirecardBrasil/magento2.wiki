@@ -7,7 +7,7 @@ Utiliza módulo da [Webkull para marketplace](https://store.webkul.com/magento2-
 O recurso que o módulo atende é:
 
 - Definir se o recurso será utilizado ou não
-- Definir um recebedor secundário em **todas** as transações.
+- Definir **um único** recebedor secundário em **todas** as transações.
 - Incluir ou não no split o valor de frete
 - Incluir ou não no split o valor de juros do parcelamento
 - Definir a porcentagem do valor enviado ao recebedor secundário
