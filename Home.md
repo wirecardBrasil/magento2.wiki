@@ -38,6 +38,8 @@ Seja bem-vinda a nossa Wiki, para facilitar o entendimento separamos nossos cont
 * [Autorizar pagamento](https://github.com/wirecardBrasil/magento2/wiki/Gerenciamento-de-Pedidos#aceitar-pagamento)
 * [Negar pagamento](https://github.com/wirecardBrasil/magento2/wiki/Gerenciamento-de-Pedidos#negar-pagamento)
 * [Reembolso](https://github.com/wirecardBrasil/magento2/wiki/Gerenciamento-de-Pedidos#reembolso-do-pagamento)
+### Split de Pagamento
+* [Usar Split](https://github.com/wirecardBrasil/magento2/wiki/Split-de-Pagamento)
 ### Dúvidas Comuns e Soluções de Problemas
 * [Dúvidas Comuns](https://github.com/wirecardBrasil/magento2/wiki/D%C3%BAvidas-Comuns-e-Solu%C3%A7%C3%B5es-de-Problemas#d%C3%BAvidas-comuns)
 * [Soluções de Problemas](https://github.com/wirecardBrasil/magento2/wiki/D%C3%BAvidas-Comuns-e-Solu%C3%A7%C3%B5es-de-Problemas#d%C3%BAvidas-comuns)
