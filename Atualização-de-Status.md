@@ -3,12 +3,20 @@ Toda a venda terá a comunicação de status final a seu Magento, essa atualiza�
 
 - Webhook
 - CronTab
+- Manual
 
 Vejas os detalhes de cada uma:
 
 ## Webhook
-A preferência de Webhooks é definida automaticamente quando autoriza o app, não requer nenhuma ação manual.
+O Webhooks é o processo pelo qual a Moip atualizará o status do pedido em seu Magento.
 
+### Como configurar
+A configuração é automática, feita assim que autoriza o módulo.
+
+> :warning: **Atenção**: A Moip limita a definição de até 5 preferência por conta. Caso tenha atingido esse limite entre em contato com o [suporte Moip](https://suporte.moip.com.br/hc/pt-br/categories/360003999833-Para-Vendedores-)
+
+
+### Não consigo receber a atualização
 Caso tenha problemas com a notificação essas são as principais causas de erro no retorno de status:
 
 1. Módulo desatualizado
@@ -49,4 +57,3 @@ Acesse o pedido e clique em "Obter atualização de Pagamento"
 
 O gestor do site pode tomar a decisão independente do real status do pedido no Moip. Para isso acesse o pedido e realize a ação desejada:
 ![#1000156346 _ Pe (1)](https://user-images.githubusercontent.com/1786389/124949576-10ab4a80-dfe8-11eb-833e-6653d6084a75.png)
-
