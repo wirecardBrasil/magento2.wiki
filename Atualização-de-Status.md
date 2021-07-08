@@ -38,4 +38,15 @@ Você pode ativar seu cron rodando na root de seu projeto:
 bin/magento cron:install
 ```
 
-  
+## Manual
+
+### Atualizar status através de consulta ao Moip
+Acesse o pedido e clique em "Obter atualização de Pagamento"
+![#1000156346 _ Pe](https://user-images.githubusercontent.com/1786389/124949309-d3df5380-dfe7-11eb-8b19-a38af94df3cc.png)
+
+### Decisão do gestor do site
+> :warning: **Atenção**: A tomada de decisão pelo gestor não altera o real status pedido junto ao Moip.
+
+O gestor do site pode tomar a decisão independente do real status do pedido no Moip. Para isso acesse o pedido e realize a ação desejada:
+![#1000156346 _ Pe (1)](https://user-images.githubusercontent.com/1786389/124949576-10ab4a80-dfe8-11eb-833e-6653d6084a75.png)
+
