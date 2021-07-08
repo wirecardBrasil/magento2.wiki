@@ -53,7 +53,7 @@ Para esse cenário siga essa [orientação](https://github.com/wirecardBrasil/ma
 <details>
 <summary><i>Eu posso fazer split com esse módulo?</i></summary>
 
-Por padrão esse módulo oferece apenas um split simples. Isso não adequado para um marketplace, por favor [saiba mais aqui](https://github.com/wirecardBrasil/magento2/wiki/Split-de-Pagamento).
+Por padrão esse módulo oferece apenas um split simples. Isso não é adequado para um marketplace, por favor [saiba mais aqui](https://github.com/wirecardBrasil/magento2/wiki/Split-de-Pagamento).
 
 </details>
 
