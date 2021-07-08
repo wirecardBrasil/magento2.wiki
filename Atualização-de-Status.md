@@ -1,5 +1,5 @@
 # Atualização de Status
-Toda a venda terá a comunicação de status final a seu Magento, essa atualização de status é feita por:
+Toda a venda terá a comunicação de status final para a sua Magento, essa atualização de status é feita por:
 
 - Webhook
 - CronTab
