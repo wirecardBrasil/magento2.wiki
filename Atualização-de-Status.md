@@ -13,7 +13,7 @@ O Webhooks é o processo pelo qual a Moip atualizará o status do pedido em seu 
 ### Como configurar
 A configuração é automática, feita assim que autoriza o módulo.
 
-> :warning: **Atenção**: A Moip limita a definição de até 5 preferência por conta. Caso tenha atingido esse limite entre em contato com o [suporte Moip](https://suporte.moip.com.br/hc/pt-br/categories/360003999833-Para-Vendedores-)
+> :warning: **Atenção**: A Moip limita a definição de até 5 preferência por conta. Caso tenha atingido esse limite entre em contato com o [suporte Moip](https://suporte.moip.com.br/hc/pt-br/categories/360003999833-Para-Vendedores-) ou [siga esse guia](https://github.com/wirecardBrasil/magento2/wiki/Removendo-Prefer%C3%AAncias-de-Webhooks-Cadastradas) e faça sozinho =)
 
 
 ### Não consigo receber a atualização
